@@ -17,7 +17,7 @@ repository's [`public/`](../public) folder, which always holds the latest build,
 | | |
 |---|---|
 | Windows | 10 or 11, on an x64 PC |
-| .NET | the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0), which Microsoft Update keeps patched |
+| .NET | the [.NET 10 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/10.0) or a later one, which Microsoft Update keeps patched |
 | The zip | `folder-size-<version>-win-x64-needs-dotnet.zip`, with `folder-size.exe` in it. Each release also has `SHA256SUMS`, the checksum of the zip |
 
 To remove it, delete `folder-size.exe`: it keeps nothing anywhere else (see [Your data](your-data.md)).

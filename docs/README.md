@@ -11,7 +11,7 @@ Every window and view of `folder-size`, with what each part of it does and how t
 ## The short version
 
 ```
-1. Download folder-size.exe from the latest release. It runs on the .NET 10 Desktop Runtime.
+1. Download folder-size.exe from the latest release. It runs on the .NET 10 Desktop Runtime or a later one.
 2. Run it, and click a drive down the side, or Choose a folder….
 3. Read the folders, largest first. Right-click one to open it, or to move it to the Recycle Bin.
 ```
